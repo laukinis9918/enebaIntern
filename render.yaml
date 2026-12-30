@@ -2,7 +2,7 @@ services:
   - type: web
     name: playmarket-api
     runtime: docker
-    dockerfilePath: ./Dockerfile
+    dockerfilePath: ./backend/Dockerfile
     dockerContext: .
     healthCheckPath: /api/health
     envVars:
